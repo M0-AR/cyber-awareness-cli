@@ -1,0 +1,279 @@
+{
+  "metadata": {
+    "title": "Cybersecurity Awareness Myth Buster",
+    "version": "1.0.0",
+    "description": "CLI-based cybersecurity awareness training tool",
+    "total_myths": 8,
+    "scoring": {
+      "correct": 10,
+      "partial": 5,
+      "wrong": 0
+    }
+  },
+  "myths": [
+    {
+      "id": "MYTH-001",
+      "title": "I have nothing to hide",
+      "category": "privacy",
+      "difficulty": "beginner",
+      "scenario": "You're setting up a new social media account. The app requests access to your contacts, location, and camera. You think: 'I have nothing to hide, so why not grant all permissions?'",
+      "question": "What should you consider before granting all permissions?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Grant all permissions - I have nothing to hide",
+          "is_correct": false,
+          "explanation": "Even with nothing to hide, unnecessary permissions can expose metadata about your behavior, contacts, and location patterns."
+        },
+        {
+          "id": "B",
+          "text": "Grant only necessary permissions - data minimization principle",
+          "is_correct": true,
+          "explanation": "Correct! Data minimization means only sharing what's required. Metadata can reveal sensitive patterns even without content."
+        },
+        {
+          "id": "C",
+          "text": "Deny all permissions - they'll work anyway",
+          "is_correct": false,
+          "explanation": "Some permissions are genuinely needed for functionality. The key is being selective, not paranoid."
+        }
+      ],
+      "learning_points": [
+        "Metadata can reveal sensitive patterns",
+        "Data minimization is a privacy best practice",
+        "Third-party data sharing creates risk beyond your control"
+      ]
+    },
+    {
+      "id": "MYTH-002",
+      "title": "Macs are immune",
+      "category": "malware",
+      "difficulty": "beginner",
+      "scenario": "Your friend says: 'I switched to Mac because they don't get viruses. I don't need antivirus software.'",
+      "question": "Is this statement accurate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Yes, Macs are completely immune to all malware",
+          "is_correct": false,
+          "explanation": "Macs are not immune. While they have some built-in protections, macOS malware does exist and is increasing."
+        },
+        {
+          "id": "B",
+          "text": "No - Macs can get malware, just less frequently targeted",
+          "is_correct": true,
+          "explanation": "Correct! Macs face fewer attacks due to smaller market share, but malware like Silver Sparrow and XCSSET proves they're not immune."
+        },
+        {
+          "id": "C",
+          "text": "Only if you download from untrusted sources",
+          "is_correct": false,
+          "explanation": "Even legitimate software can be compromised (supply chain attacks). All platforms need protection."
+        }
+      ],
+      "learning_points": [
+        "No OS is completely immune to malware",
+        "Market share affects targeting frequency",
+        "Built-in protections are not sufficient alone"
+      ]
+    },
+    {
+      "id": "MYTH-003",
+      "title": "Incognito equals hidden",
+      "category": "privacy",
+      "difficulty": "intermediate",
+      "scenario": "You're using Incognito/Private browsing mode to research a surprise gift. You think: 'Nobody can see what I'm browsing now.'",
+      "question": "What does Incognito/Private mode actually do?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hides browsing from ISP, employer, and websites",
+          "is_correct": false,
+          "explanation": "Incognito only hides activity from local device. ISP, employers, and websites can still see your traffic."
+        },
+        {
+          "id": "B",
+          "text": "Only prevents local history/storage, not network visibility",
+          "is_correct": true,
+          "explanation": "Correct! Incognito clears local data but doesn't hide traffic from network observers. Use VPN for that."
+        },
+        {
+          "id": "C",
+          "text": "Provides complete anonymity online",
+          "is_correct": false,
+          "explanation": "True anonymity requires Tor or VPN. Incognito is just local privacy."
+        }
+      ],
+      "learning_points": [
+        "Incognito = local privacy only",
+        "ISP and network admins can still see traffic",
+        "Websites still track via IP and other methods"
+      ]
+    },
+    {
+      "id": "MYTH-004",
+      "title": "Strong password is enough",
+      "category": "authentication",
+      "difficulty": "intermediate",
+      "scenario": "You've created a strong 16-character password with mixed case, numbers, and symbols. You think: 'This password is unbreakable, so I don't need 2FA.'",
+      "question": "Is a strong password sufficient protection?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Yes - strong passwords are mathematically uncrackable",
+          "is_correct": false,
+          "explanation": "Strong passwords can still be compromised via phishing, keyloggers, or database breaches."
+        },
+        {
+          "id": "B",
+          "text": "No - 2FA adds crucial protection against credential theft",
+          "is_correct": true,
+          "explanation": "Correct! 2FA protects even if passwords are compromised. Breaches expose millions of 'strong' passwords daily."
+        },
+        {
+          "id": "C",
+          "text": "Only if you never reuse it anywhere",
+          "is_correct": false,
+          "explanation": "Even unique passwords can be phished. 2FA is essential defense-in-depth."
+        }
+      ],
+      "learning_points": [
+        "Passwords alone are insufficient",
+        "2FA protects against credential theft",
+        "Phishing bypasses password strength"
+      ]
+    },
+    {
+      "id": "MYTH-005",
+      "title": "Simple phishing is easy to spot",
+      "category": "social_engineering",
+      "difficulty": "advanced",
+      "scenario": "You receive an email that looks like it's from your bank, with their logo and correct formatting. It says: 'Suspicious activity detected. Click here to verify your account.' The link goes to bank-secure-login.com",
+      "question": "How do you verify if this is legitimate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Click the link - it looks official with the bank logo",
+          "is_correct": false,
+          "explanation": "Logos and formatting can be copied. Phishing sites are increasingly sophisticated."
+        },
+        {
+          "id": "B",
+          "text": "Check the sender's actual email address and hover over links",
+          "is_correct": true,
+          "explanation": "Correct! Verify the sender domain (not just display name) and hover to see actual URLs before clicking."
+        },
+        {
+          "id": "C",
+          "text": "Forward to friends to ask if they got similar emails",
+          "is_correct": false,
+          "explanation": "This spreads the phishing attempt. Contact your bank directly through official channels."
+        }
+      ],
+      "learning_points": [
+        "Phishing emails can be very sophisticated",
+        "Always verify sender domain, not display name",
+        "Hover over links before clicking"
+      ]
+    },
+    {
+      "id": "MYTH-006",
+      "title": "Infected equals slow",
+      "category": "malware",
+      "difficulty": "intermediate",
+      "scenario": "Your computer is running normally - no slowdowns, no popups. You think: 'Since my computer is fast, I'm probably not infected.'",
+      "question": "Is performance a reliable indicator of infection?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Yes - malware always causes noticeable slowdown",
+          "is_correct": false,
+          "explanation": "Many modern malware types are designed to be stealthy and avoid detection."
+        },
+        {
+          "id": "B",
+          "text": "No - modern malware is designed to be stealthy",
+          "is_correct": true,
+          "explanation": "Correct! Spyware, rootkits, and cryptominers often operate silently in the background."
+        },
+        {
+          "id": "C",
+          "text": "Only if you have an older computer",
+          "is_correct": false,
+          "explanation": "Stealth malware affects all systems. Regular security scans are essential."
+        }
+      ],
+      "learning_points": [
+        "Performance is not a reliable infection indicator",
+        "Modern malware is designed for stealth",
+        "Regular security scans are essential"
+      ]
+    },
+    {
+      "id": "MYTH-007",
+      "title": "Public Wi-Fi is safe",
+      "category": "networking",
+      "difficulty": "intermediate",
+      "scenario": "You're at a coffee shop and connect to their free Wi-Fi to check your bank account. The network requires no password and seems legitimate.",
+      "question": "What risks should you consider?",
+      "options": [
+        {
+          "id": "A",
+          "text": "No risks - public Wi-Fi is encrypted and secure",
+          "is_correct": false,
+          "explanation": "Public Wi-Fi is often unencrypted and can be intercepted by attackers."
+        },
+        {
+          "id": "B",
+          "text": "High risk - use VPN and avoid sensitive activities",
+          "is_correct": true,
+          "explanation": "Correct! Public Wi-Fi can be intercepted. Use VPN and avoid banking/sensitive activities."
+        },
+        {
+          "id": "C",
+          "text": "Low risk if you don't download files",
+          "is_correct": false,
+          "explanation": "Even browsing can be intercepted. Man-in-the-middle attacks are common on public networks."
+        }
+      ],
+      "learning_points": [
+        "Public Wi-Fi is often unencrypted",
+        "Man-in-the-middle attacks are common",
+        "VPN provides essential protection"
+      ]
+    },
+    {
+      "id": "MYTH-008",
+      "title": "100% antivirus",
+      "category": "malware",
+      "difficulty": "advanced",
+      "scenario": "You have premium antivirus software installed and it shows '100% protection'. You think: 'I'm completely safe from all threats.'",
+      "question": "Is 100% protection realistic?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Yes - premium antivirus catches everything",
+          "is_correct": false,
+          "explanation": "No antivirus can catch 100% of threats. Zero-day attacks and advanced persistent threats can bypass detection."
+        },
+        {
+          "id": "B",
+          "text": "No - defense requires multiple layers (antivirus + behavior + updates)",
+          "is_correct": true,
+          "explanation": "Correct! Security is defense-in-depth: antivirus + firewall + updates + safe practices + user awareness."
+        },
+        {
+          "id": "C",
+          "text": "Only if you scan daily",
+          "is_correct": false,
+          "explanation": "Scanning helps but doesn't guarantee 100% protection. Layered security is essential."
+        }
+      ],
+      "learning_points": [
+        "No single solution provides 100% protection",
+        "Defense-in-depth is the security model",
+        "User behavior is part of the security stack"
+      ]
+    }
+  ]
+}
